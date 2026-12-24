@@ -1,20 +1,17 @@
 #!/usr/bin/python3
 import random
+
 number = random.randint(-10000, 10000)
-number2=str(number)
+number2 = str(number)
 
-if number<0:
-    if int(number2[-1]) < 6 and int(number2[-1])!=0:
-        print(f"Last digit of {number2} and is -{number2[-1]} and is less than 6 and not 0 ")
-
-    elif int(number2[-1]) == 0:
-        print(f"Last digit of {number2} and is {number2[-1]} and is 0")
+if number < 0:
+    last_digit = -int(number2[-1])
 else:
-    if int(number2[-1]) < 6 and int(number2[-1])!=0:
-        print(f"Last digit of{number2} and is {number2[-1]} and is less than 6 and not 0 ")
+    last_digit = int(number2[-1])
 
-    elif int(number2[-1]) == 0:
-        print(f"Last digit of{number2} and is {number2[-1]} and is 0")
-
-    else:
-        print(f"Last digit of{number2} and is {number2[-1]} and is greater than 5 ")
+if last_digit > 5:
+    print(f"Last digit of {number} is {last_digit} and is greater than 5")
+elif last_digit == 0:
+    print(f"Last digit of {number} is {last_digit} and is 0")
+else:
+    print(f"Last digit of {number} is {last_digit} and is less than 6 and not 0")
